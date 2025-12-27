@@ -1,0 +1,15 @@
+port: "8080"
+
+db:
+  username: "postgres"
+  password: "postgres"
+  host: "localhost"
+  port: "5432"
+  dbname: "file_storage"
+  sslmode: "disable"
+
+filestorage:
+  endpoint: "localhost:9000"
+  bucket: "uploads"
+  accessKey: "minio"
+  secretKey: "minio123"
